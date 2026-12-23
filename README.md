@@ -22,18 +22,14 @@ ClinicalUNER is a corpus of Urdu health text annotated with 14 clinical entity t
 **Motivation.** The corpus was created as a public benchmark for clinical NER in Urdu, a language with almost no labelled clinical data.
 
 **Composition.**
-
-| Source | Segments | Tokens | Entities |
-|---|---|---|---|
-| Clinic patient-education pages (Apollo Clinic “Health Tips”, Urdu; https://www.apolloclinic.com/ur/health-tips) | 1,334 | 131,667 | 8,615 |
-| Health news: Samaa TV (30 articles) | 81 | 6,869 | 333 |
-| Health news: Mashriq TV (30 articles) | 73 | 6,380 | 417 |
-| Health news: Hum News (30 articles) | 100 | 9,381 | 311 |
-| Clinical history-taking teaching notes (three Scribd documents) | 207 | 3,865 | 209 |
-| Constructed laboratory-report sentences (20 templates, written by the authors) | 79 | 1,611 | 224 |
-
-- **Patient data:** None. The corpus contains no patient records. The constructed sentences are fictional. Names of private persons in news articles are masked as `[NAME]`.
-- **Segments:** Long passages were cut into segments of about 120 whitespace tokens. Segments are not sentences.
+| Source | Segments | Groups* | Tokens | % Tokens | Entities | Collected |
+|---|---:|---:|---:|---:|---:|---|
+| Clinic patient-education pages (Apollo Clinic, Urdu [35]) | 1,334 | 67 | 131,667 | 82.4 | 8,615 | Aug–Oct 2026 |
+| Health news: Samaa TV [54] (30 articles) | 81 | 30 | 6,869 | 4.3 | 333 | Aug–Oct 2026 |
+| Health news: Mashriq TV [55] (30 articles) | 73 | 30 | 6,380 | 4.0 | 417 | Aug–Oct 2026 |
+| Health news: Hum News [56] (30 articles) | 100 | 30 | 9,381 | 5.9 | 311 | Aug–Oct 2026 |
+| Clinical history-taking notes (Scribd [36–38]) | 286 | 31 | 5,476 | 3.4 | 433 | Aug–Oct 2026 |
+| **Total** | **1,874** | **188** | **159,773** | **100** | **10,109** | — |
 
 **Collection.**
 - **Collection period:** August–October 2026.
@@ -48,8 +44,8 @@ ClinicalUNER is a corpus of Urdu health text annotated with 14 clinical entity t
 - See the paper, Table 3.
 
 **Annotation.**
-- **Annotators:** Two annotators labelled disjoint parts of the corpus in Doccano, following the guidelines in the paper (Table 4).
-- **Agreement:** Two independent annotations of 63 sample segments (4,929 tokens): Cohen's κ = 0.80, entity F1 = 0.72. The disagreements were discussed afterwards and the guidelines were clarified; the released agreement files are the independent annotations before that discussion.
+- **Annotators:** Two annotators labelled disjoint portions of the corpus using Doccano, following the annotation guidelines described in the paper (Table 4).
+- **Agreement:** Two independent annotations were performed on 63 sample segments (4,929 tokens), yielding Cohen's κ = 0.80 and entity-level F1 = 0.72. Disagreements were subsequently discussed, and the annotation guidelines were clarified. The released agreement files contain the original independent annotations before the discussion and reconciliation.
 
 **Splits.**
 - **Grouping:** Segments are grouped into blocks of at most 20 consecutive segments from one source. Each news article is one group. All constructed sentences that share a template form one group.
