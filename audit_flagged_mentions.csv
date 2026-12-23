@@ -1,0 +1,172 @@
+﻿seg_id,start_token,end_token,label,mention,context,reason
+8,17,17,Symptom,ذیل,کے دوران ، ڈاکٹر مندرجہ ذیل چیزوں کی تلاش کریں گے,single function word labelled as entity
+13,24,24,Symptom,ذیل,باعث بنتی ہے ۔ درج ذیل طبی انتظام کے اختیارات عام,single function word labelled as entity
+114,1,2,Anatomy,میں خون,الٹی میں خون 9 .,span starts with function word
+286,82,82,Symptom,ذیل,کی ضرورت ہے ۔ درج ذیل صورتوں میں فوری طبی جانچ,single function word labelled as entity
+300,30,30,Lab_test,کو,۔ ذہنی صحت کی ضروریات کو اس کے ذریعے پورا کرنا,single function word labelled as entity
+332,81,84,Medication,ایک اینٹی وائرل دوا,، ( ، ) ، ایک اینٹی وائرل دوا کچھ انفیکشنز کے دورانیے کو,span starts with function word
+362,66,67,Anatomy,میں خون,شدید حالتوں میں ، گردوں میں خون کے بہاؤ کو بحال کرنے,span starts with function word
+390,108,108,Symptom,ذیل,سنڈروم بنیادی طور پر درج ذیل کو متاثر کرتا ہے :,single function word labelled as entity
+487,80,81,Symptom,کی سوزش,کی نلیاں اور بیچوالا ٹشو کی سوزش ہوتی ہے ۔ یہ حالت,span starts with function word
+493,89,89,Symptom,ذیل,وجوہات کی وجوہات کو درج ذیل درجہ بندی کیا جا سکتا,single function word labelled as entity
+502,88,89,Symptom,میں درد,توازن کی وجہ سے پٹھوں میں درد یا دل کی بے ترتیب,span starts with function word
+509,85,86,Symptom,کی سوزش,۔ : اس میں گلوومیرولی کی سوزش شامل ہے ، جس سے,span starts with function word
+512,30,30,Symptom,ذیل,پر مرکوز ہے ۔ درج ذیل طبی انتظامی حکمت عملیوں کو,single function word labelled as entity
+528,12,13,Symptom,کی سوزش,ہے جس کی خصوصیات اور کی سوزش ہوتی ہے ۔ یہ حالت,span starts with function word
+541,110,110,Diagnosis,ہچکچاہٹ,، زیادہ تر لوگ جو ہچکچاہٹ کا شکار ہوتے ہیں وہ,"implausible type (likely mistranslation of ""concussion"")"
+542,25,25,Diagnosis,ہچکچاہٹ,تک رہ سکتی ہیں ۔ ہچکچاہٹ کی کچھ علامات یہ ہیں,"implausible type (likely mistranslation of ""concussion"")"
+543,0,0,Diagnosis,ہچکچاہٹ,ہچکچاہٹ ہے یا دوسرے درجے کا,"implausible type (likely mistranslation of ""concussion"")"
+543,6,6,Diagnosis,ہچکچاہٹ,ہے یا دوسرے درجے کا ہچکچاہٹ ہے ، تو اسے ختم,"implausible type (likely mistranslation of ""concussion"")"
+543,81,81,Diagnosis,ہچکچاہٹ,طریقے یہ ہیں جس کو ہچکچاہٹ کا سامنا کرنا پڑا ہے,"implausible type (likely mistranslation of ""concussion"")"
+543,92,92,Diagnosis,ہچکچاہٹ,: فرض کریں کہ کوئی ہچکچاہٹ ہو گی : جب کسی,"implausible type (likely mistranslation of ""concussion"")"
+543,110,110,Diagnosis,ہچکچاہٹ,ہمیشہ فرض کریں کہ یہ ہچکچاہٹ کا باعث بن سکتا ہے,"implausible type (likely mistranslation of ""concussion"")"
+545,119,119,Diagnosis,ہچکچاہٹ,سر کی کوئی بھی چوٹ ہچکچاہٹ کا باعث بن سکتی ہے,"implausible type (likely mistranslation of ""concussion"")"
+546,28,28,Diagnosis,ہچکچاہٹ,کے ظاہر ہونے سے پہلے ہچکچاہٹ کو کیسے سنبھالا جائے ؟,"implausible type (likely mistranslation of ""concussion"")"
+547,15,15,Diagnosis,ہچکچاہٹ,۔ عام طور پر ، ہچکچاہٹ کے بعد ، متاثرہ شخص,"implausible type (likely mistranslation of ""concussion"")"
+548,13,13,Diagnosis,ہچکچاہٹ,● بدگمانی اور الجھن یہ ہچکچاہٹ کی یقینی علامات ہیں ۔,"implausible type (likely mistranslation of ""concussion"")"
+548,49,49,Diagnosis,ہچکچاہٹ,اور ممکنہ طور پر ایک ہچکچاہٹ واقع ہوئی ہے ۔ اس,"implausible type (likely mistranslation of ""concussion"")"
+548,101,101,Diagnosis,ہچکچاہٹ,پر کال کریں ۔ ایک ہچکچاہٹ کی وجوہات کیا ہیں ؟,"implausible type (likely mistranslation of ""concussion"")"
+549,56,57,Anatomy,میں خون,۔ دماغی چوٹ کے نتیجے میں خون بہہ سکتا ہے ، جو,span starts with function word
+549,75,75,Diagnosis,ہچکچاہٹ,، یہ ضروری ہے کہ ہچکچاہٹ والے شخص کی نگرانی کی,"implausible type (likely mistranslation of ""concussion"")"
+550,90,90,Diagnosis,ہچکچاہٹ,سب سے شدید قسم کا ہچکچاہٹ ہے ۔ یہ تب ہوتا,"implausible type (likely mistranslation of ""concussion"")"
+551,13,13,Diagnosis,ہچکچاہٹ,سرگرمیوں کی فہرست ہے جو ہچکچاہٹ پیدا کرنے کے زیادہ امکانات,"implausible type (likely mistranslation of ""concussion"")"
+551,116,116,Diagnosis,ہچکچاہٹ,کے لیے اہم ہے ۔ ہچکچاہٹ کی وجہ سے پیچیدگیاں پیدا,"implausible type (likely mistranslation of ""concussion"")"
+552,86,86,Diagnosis,ہچکچاہٹ,پوسٹ کنکشن سنڈروم : اگر ہچکچاہٹ کی علامات ، جیسے سر,"implausible type (likely mistranslation of ""concussion"")"
+552,115,115,Diagnosis,ہچکچاہٹ,درد : اگر آپ کو ہچکچاہٹ کی وجہ سے ہونے والے,"implausible type (likely mistranslation of ""concussion"")"
+553,47,47,Diagnosis,ہچکچاہٹ,: اگر آپ کو پہلے ہچکچاہٹ کے اثرات کے حل نہ,"implausible type (likely mistranslation of ""concussion"")"
+553,90,90,Diagnosis,ہچکچاہٹ,دیا جاتا ہے کہ وہ ہچکچاہٹ کا سامنا کرنے کے بعد,"implausible type (likely mistranslation of ""concussion"")"
+553,101,101,Diagnosis,ہچکچاہٹ,کھیلوں سے دور رہیں ۔ ہچکچاہٹ کو روکنے کے لیے آپ,"implausible type (likely mistranslation of ""concussion"")"
+554,61,61,Diagnosis,ہچکچاہٹ,ڈھیلی سیڑھیاں ۔ نتیجہ ایک ہچکچاہٹ ، اگر بروقت علاج نہ,"implausible type (likely mistranslation of ""concussion"")"
+556,2,2,Diagnosis,ہچکچاہٹ,کیا ایک ہچکچاہٹ فوری طور پر محسوس کیا,"implausible type (likely mistranslation of ""concussion"")"
+556,19,19,Diagnosis,ہچکچاہٹ,صورتوں میں ، جب کوئی ہچکچاہٹ ہوتی ہے ، تو علامات,"implausible type (likely mistranslation of ""concussion"")"
+557,6,6,Diagnosis,ہچکچاہٹ,آپ دیکھیں کہ کسی کو ہچکچاہٹ ہے تو کیا کریں ؟,"implausible type (likely mistranslation of ""concussion"")"
+558,87,88,Symptom,کی سوزش,حالت ہے جس کی خصوصیات کی سوزش ہوتی ہے ، جو گھٹنے,span starts with function word
+560,57,58,Symptom,کی سوزش,کا مختصر جائزہ : اسباب کی سوزش مختلف عوامل کے نتیجے میں,span starts with function word
+561,29,30,Symptom,کی سوزش,اور سادہ طبی تعریف کو کی سوزش کے طور پر بیان کیا,span starts with function word
+562,130,131,Symptom,کی سوزش,ہڈی سے جوڑنے والے ٹینڈن کی سوزش شامل,span starts with function word
+569,5,6,Anatomy,میں خون,سوزش : جسم اس علاقے میں خون کے بہاؤ اور مدافعتی خلیوں,span starts with function word
+580,52,52,Symptom,ذیل,کے دوران ، ڈاکٹر مندرجہ ذیل چیزوں کی تلاش کریں گے,single function word labelled as entity
+600,29,30,Symptom,میں درد,اکثر گھٹنے کے اندرونی حصے میں درد اور نرمی کا سبب بنتا,span starts with function word
+617,20,21,Anatomy,میں خون,ہے ، جس کے نتیجے میں خون میں آکسیجن کی سطح کم,span starts with function word
+624,103,104,Anatomy,میں خون,جس کی وجہ سے جسم میں خون کا بہاؤ کم ہو جاتا,span starts with function word
+635,11,12,Anatomy,میں خون,۔ پلمونری ایٹریسیا : پھیپھڑوں میں خون کے بہاؤ کو متاثر کرنے,span starts with function word
+662,70,102,Sign,کی علامات کیا ہیں ؟ ایک صحت کی حالت ہے جو اس وقت پیدا ہوتی ہے جب آپ کے تھائیرائیڈ غدود آپ کے جسم کی ضرورت سے زیادہ تھائیرائیڈ ہارمون پیدا کرتے ہیں,ہیلتھ لائبریری کیا ہے ؟ کی علامات کیا ہیں ؟ ایک صحت کی حالت ہے جو اس وقت پیدا ہوتی ہے جب آپ کے تھائیرائیڈ غدود آپ کے جسم کی ضرورت سے زیادہ تھائیرائیڈ ہارمون پیدا کرتے ہیں ۔ اس حالت کو اوور,span crosses sentence punctuation
+666,106,106,Symptom,ذیل,علامات اور علامات میں درج ذیل شامل ہیں : آنکھیں جو,single function word labelled as entity
+668,20,20,Symptom,ذیل,ہیں ۔ اس میں درج ذیل شامل ہیں : قبر کی,single function word labelled as entity
+671,10,10,Symptom,ذیل,کے عوامل کی فہرست درج ذیل ہے : عمر 60 سال,single function word labelled as entity
+672,12,12,Symptom,ذیل,ہے ، جن میں درج ذیل شامل ہیں : قلبی یا,single function word labelled as entity
+672,44,44,Symptom,ذیل,ہیں ۔ اس میں درج ذیل شامل ہیں : فبلیشن (,single function word labelled as entity
+675,13,13,Symptom,ذیل,علاج کے اختیارات میں درج ذیل شامل ہیں : تائرائڈ کی,single function word labelled as entity
+676,118,119,Symptom,میں درد,سی پی ہیلتھ لائبریری آنکھوں میں درد - علامات ، وجوہات اور,span starts with function word
+692,14,15,Symptom,میں درد,شقیقہکسی بھی آنکھ کی ساکٹ میں درد کا سبب بن سکتا ہے,span starts with function word
+695,64,65,Symptom,کی سوزش,آپٹک نیورائٹس میں آپٹک اعصاب کی سوزش شامل ہوتی ہے ، جو,span starts with function word
+698,32,32,Symptom,ذیل,اور اگر آپ کو درج ذیل میں سے کوئی نظر آئے,single function word labelled as entity
+699,72,72,Symptom,ذیل,کی تشخیص کے لیے درج ذیل ٹیسٹ اور طریقہ کار استعمال,single function word labelled as entity
+728,124,124,Symptom,ذیل,سب سے عام وجوہات درج ذیل ہیں : خستہ وٹامن اے,single function word labelled as entity
+731,1,1,Symptom,ذیل,درج ذیل علامات میں سے کچھ ہیں,single function word labelled as entity
+732,20,21,Symptom,میں درد,روشنی کی حساسیت ، آنکھوں میں درد میں اضافہ ، اور بینائی,span starts with function word
+732,116,116,Symptom,ذیل,کے علاج کے لیے درج ذیل نسخے کی دوائیں استعمال کی,single function word labelled as entity
+738,63,63,Symptom,ذیل,کو بڑے پیمانے پر درج ذیل اقسام میں تقسیم کیا گیا,single function word labelled as entity
+742,46,46,Symptom,ذیل,کب ملنا ہے ؟ درج ذیل شرائط کے لیے آپ کو,single function word labelled as entity
+743,22,22,Symptom,ذیل,پیداوار ہے ۔ یہ مندرجہ ذیل میں سے کسی کی وجہ,single function word labelled as entity
+754,71,71,Symptom,ذیل,گھنٹے بعد کی تشریح درج ذیل ہے : ● عام خون,single function word labelled as entity
+758,80,80,Symptom,ذیل,ہوں گے ۔ وہ درج ذیل ہیں : ● دل کی,single function word labelled as entity
+765,19,21,Symptom,کے پیشاب میں,، ذیابیطس کیٹوآکسیڈوسس ( آپ کے پیشاب میں کیٹون جسموں کی بڑھتی ہوئی,span starts with function word
+768,18,19,Anatomy,میں خون,کے جوائنٹ کیپسول میں جوڑوں میں خون بہنے یا سائنوویئل فلوئڈ کے,span starts with function word
+778,21,21,Symptom,ذیل,سکتا ہے ۔ روک تھام ذیل میں دی گئی روک تھام,single function word labelled as entity
+783,130,169,Anatomy,بے وقوفانہ فریب میں مبتلا لوگ اکثر دوسروں کے بارے میں بلاجواز مشکوک ہوتے ہیں ۔ اس سے ان کے لیے نوکری رکھنا ، دوستی برقرار رکھنا ، اور یہاں تک کہ طبی مدد حاصل کرنا مشکل ہو سکتا ہے,میں شروع ہوتی ہے ۔ بے وقوفانہ فریب میں مبتلا لوگ اکثر دوسروں کے بارے میں بلاجواز مشکوک ہوتے ہیں ۔ اس سے ان کے لیے نوکری رکھنا ، دوستی برقرار رکھنا ، اور یہاں تک کہ طبی مدد حاصل کرنا مشکل ہو سکتا ہے ۔ اگرچہ,span crosses sentence punctuation
+784,42,42,Symptom,ذیل,شیزوفرینیا کی علامات میں درج ذیل شامل ہیں : ● وہم,single function word labelled as entity
+786,75,75,Symptom,ذیل,خطرے والے عوامل میں درج ذیل شامل ہیں : دماغ میں,single function word labelled as entity
+796,87,87,Symptom,ذیل,نہیں بنتی ہیں ۔ درج ذیل علامات ہو سکتی ہیں :,single function word labelled as entity
+797,33,33,Symptom,ذیل,نرمی بچوں میں ، مندرجہ ذیل علامات عام طور پر دیکھی,single function word labelled as entity
+807,94,95,Anatomy,میں خون,کی وجہ سے ان شریانوں میں خون کا بہاؤ کم ہوتا ہے,span starts with function word
+848,125,126,Anatomy,میں خون,میں شامل ہیں : پاخانہ میں خون کالا یا ٹیری اسٹول مستقل,span starts with function word
+850,87,88,Anatomy,میں خون,کے کینسر کی علامات پیشاب میں خون کا ہمیشہ جائزہ لینا چاہیے,span starts with function word
+859,103,104,Anatomy,میں خون,۔ آنکھ کے سفید حصے میں خون کا سرخ دھبہ ہو گا,span starts with function word
+867,52,52,Symptom,ذیل,کے حادثے کے بعد درج ذیل علامات محسوس کرتے ہیں :,single function word labelled as entity
+868,128,128,Symptom,ذیل,؟ آپ احتیاط سے اور ذیل میں,single function word labelled as entity
+878,85,85,Symptom,ذیل,پر اگر آپ کو درج ذیل میں سے کوئی بھی نظر,single function word labelled as entity
+879,60,60,Symptom,ذیل,گا ، جس میں درج ذیل اقدامات شامل ہو سکتے ہیں,single function word labelled as entity
+894,62,62,Symptom,ذیل,ظاہر ہوتی ہے ۔ درج ذیل حالات میں فوری طبی امداد,single function word labelled as entity
+904,57,57,Symptom,ذیل,جلد کی سوزش کو درج ذیل اقدامات سے روکا جا سکتا,single function word labelled as entity
+914,68,68,Symptom,ذیل,پیچیدہ ملیریا میں ، درج ذیل علامات گرم ، سردی اور,single function word labelled as entity
+918,90,91,Temporal,ایک ہفتہ,، سفر کرنے کے بعد ایک ہفتہ یا اس سے زیادہ رہتا,span starts with function word
+927,124,124,Symptom,ذیل,خرابی کی کچھ پیچیدگیاں درج ذیل ہیں,single function word labelled as entity
+930,76,76,Symptom,ذیل,سکتے ہیں ان میں درج ذیل شامل ہیں : انفرادی نفسیاتی,single function word labelled as entity
+951,113,114,Anatomy,میں خون,ہمارے جسم کے بیشتر حصوں میں خون بہہ سکتا ہے ۔ تاہم,span starts with function word
+952,23,23,Symptom,ذیل,نکسیر کی مختلف اقسام درج ذیل ہیں ۔ اوپری سر :,single function word labelled as entity
+954,1,2,Anatomy,میں خون,اسکلیرا میں خون کی ایک ٹوٹی ہوئی نالی,span starts with function word
+955,57,58,Anatomy,میں خون,۔ معدے کے اوپری حصے میں خون بہنا معدے کا کم خون,span starts with function word
+956,91,91,Symptom,ذیل,ہیں ۔ ان میں درج ذیل شامل ہیں : دباؤ ڈالنے,single function word labelled as entity
+957,83,83,Symptom,ذیل,اگر آپ کو بھی درج ذیل علامات نظر آئیں : سانس,single function word labelled as entity
+958,31,31,Symptom,ذیل,ہیں ، جن میں درج ذیل شامل ہیں : تکلیف دہ,single function word labelled as entity
+960,118,119,Anatomy,میں خون,سے ) : ڈورا میٹر میں خون کا رسنا ( دماغ اور,span starts with function word
+962,70,70,Symptom,ذیل,کی ضرورت ہے ۔ درج ذیل چند حالات ہیں جن کا,single function word labelled as entity
+963,71,71,Symptom,ذیل,کی کوشش کرنی چاہیے ۔ ذیل میں کچھ طریقے یا علاج,single function word labelled as entity
+965,114,114,Symptom,ذیل,برقرار رکھنے کے لیے درج ذیل کا استعمال کیا جا سکتا,single function word labelled as entity
+967,9,9,Symptom,ذیل,نکسیر ۔ ہیمرج کو مندرجہ ذیل درجہ بندی کیا گیا ہے,single function word labelled as entity
+970,0,0,Symptom,ذیل,ذیل پر غور کرنا چاہیے ۔,single function word labelled as entity
+973,29,29,Symptom,ذیل,علامات ہوتی ہیں جو درج ذیل ہیں ۔ جسم کے ایک,single function word labelled as entity
+975,114,115,Anatomy,میں خون,ملے ۔ صحت مند لوگوں میں خون میں آکسیجن کی سطح 75,span starts with function word
+992,65,66,Anatomy,میں خون,دماغی بیماری ہے جو دماغ میں خون کے بہاؤ کو روکتی ہے,span starts with function word
+992,125,126,Anatomy,میں خون,کی وجہ سے یا دماغ میں خون کی,span starts with function word
+996,106,107,Anatomy,میں خون,۔ اس قسم میں دماغ میں خون کے بہاؤ میں عارضی رکاوٹ,span starts with function word
+998,21,21,Symptom,ذیل,ہوتی ہیں ، جیسا کہ ذیل میں بیان کیا گیا ہے,single function word labelled as entity
+999,25,25,Symptom,ذیل,شکار بناتی ہے ؟ مندرجہ ذیل وجوہات ہیں جن کی وجہ,single function word labelled as entity
+1005,0,0,Symptom,ذیل,ذیل میں کچھ تجاویز ہیںاسٹروک کو,single function word labelled as entity
+1006,47,48,Symptom,کی سوزش,علاج اور روک تھام پیریکارڈائٹس کی سوزش ہے ۔ دل کی جھِلّی,span starts with function word
+1024,64,65,Sign,میں ہسٹامینز,آپ کا مدافعتی نظام خون میں ہسٹامینز جاری کرے گا ۔ یہ,span starts with function word
+1025,17,18,Symptom,اور تھکاوٹ,ناک ڈرپ ، کھانسی ، اور تھکاوٹ عام الرجین کیا ہیں جو,span starts with function word
+1031,99,100,Disease,کے وائرس,زکام کا آغاز نزلہ زکام کے وائرس کے سامنے آنے کے ایک,span starts with function word
+1031,112,115,Disease,ہے ۔ گھاس بخار,تین دن کے درمیان ہوتا ہے ۔ گھاس بخار کی مدت کی وضاحت نہیں,span crosses sentence punctuation
+1034,37,38,Symptom,کے بخار,کا کافی کا کپ آپ کے بخار کو خراب کر سکتا ہے,span starts with function word
+1038,6,7,Anatomy,میں عینک,کے حالات موتیابند : آنکھ میں عینک کا بادل جو بصارت کو,span starts with function word
+1039,40,41,Anatomy,میں خون,بلند فشار خون : ریٹنا میں خون کی نالیوں کو نقصان پہنچا,span starts with function word
+1040,78,81,Symptom,کو دیکھنے میں دشواری,یا تکلیف سر درد رات کو دیکھنے میں دشواری دوہری بصارت پردیی نقطہ نظر,span starts with function word
+1041,6,7,Anatomy,ایک آنکھ,ہے ، خاص طور پر ایک آنکھ میں اس کے ساتھ شدید,span starts with function word
+1042,40,42,Procedure,ایک جامع معائنہ,کرنے کے لیے آنکھوں کا ایک جامع معائنہ کرے گا ۔ تشخیصی ٹیسٹ,span starts with function word
+1042,74,77,Procedure,کی ساخت کا جائزہ,لیمپ کا امتحان : آنکھ کی ساخت کا جائزہ لینے اور کسی بھی اسامانیتا,span starts with function word
+1047,97,99,Disease,یا میکولر انحطاط,کا مستقل نقصان ( گلوکوما یا میکولر انحطاط جیسے حالات کی سنگین صورتوں,span starts with function word
+1051,27,28,Disease,یا موتیابند,طور پر اگر یہ پریسبیوپیا یا موتیابند کی وجہ سے ہو ۔,span starts with function word
+1061,111,117,Disease,پر ، ولسن کی بیماری ، ہیموکرومیٹوسس,عوارض ( مثال کے طور پر ، ولسن کی بیماری ، ہیموکرومیٹوسس ) جگر کے کینسر کا,span starts with function word
+1066,8,9,Anatomy,میں جگر,خطرے کا عنصر ، سروسس میں جگر کے دائمی نقصان کی وجہ,span starts with function word
+1066,10,12,Symptom,کے دائمی نقصان,عنصر ، سروسس میں جگر کے دائمی نقصان کی وجہ سے جگر پر,span starts with function word
+1066,15,16,Disease,سے جگر,کے دائمی نقصان کی وجہ سے جگر پر داغ پڑنا شامل ہے,span starts with function word
+1066,17,18,Sign,پر داغ,نقصان کی وجہ سے جگر پر داغ پڑنا شامل ہے ۔ یہ,span starts with function word
+1075,18,19,Sign,ایک گانٹھ,کے دائیں اوپری حصے میں ایک گانٹھ یا ماس سیال جمع ہونے,span starts with function word
+1075,20,21,Anatomy,یا ماس,اوپری حصے میں ایک گانٹھ یا ماس سیال جمع ہونے کی وجہ,span starts with function word
+1075,103,104,Disease,کے کینسر,خون بہنا ) میٹاسٹیٹک جگر کے کینسر کی علامات بنیادی جگر کے,span starts with function word
+1076,93,96,Anatomy,یا معدے کی نالی,) دل ، گردے ، یا معدے کی نالی جگر کے کینسر کی تشخیص,span starts with function word
+1128,71,72,Symptom,میں ہیماتوریا,' کہا جاتا ہے ۔ میں ہیماتوریا کو کیسے روک سکتا ہوں,span starts with function word
+1164,66,70,Symptom,منہ ۔ کھینچا ہوا یاخشک,جگہ ۔ خشک زبان اور منہ ۔ کھینچا ہوا یاخشک جلد بالغوں انتہائی پیاس لگ,span crosses sentence punctuation
+1184,104,104,Diagnosis,کی,استعمال ایتھروسکلروسیس اور کورونری دل کی بیماری تختی کی تعمیر کارڈیومیپوپی,single function word labelled as entity
+1186,44,44,Diagnosis,کی,اقدامات ہیں جو آپ دل کی بیماری کو روکنے کے لیے,single function word labelled as entity
+1197,48,49,Disease,کے کینسر,' میلانوما ' یا جلد کے کینسر کے کے بارے میں جانتے,span starts with function word
+1209,51,53,Disease,کریں ۔ ایک,500 - 1066 پر کال کریں ۔ ایک سے زیادہ سکلیروسیس کی تشخیص,span crosses sentence punctuation
+1210,100,101,Disease,کی ہڈی,: جو آپ کی ریڑھ کی ہڈی اور دماغ پر ایک سے,span starts with function word
+1213,120,122,Gender,ہے ، کموٹامن,سکلیروسیس کی خاندانی تاریخ شامل ہے ، کموٹامن ڈیسطح ، خواتین کی جنس,span starts with function word
+1261,129,130,Temporal,ایک سال,، اگر کسی عورت کو ایک سال,span starts with function word
+1274,50,50,Diagnosis,کی,فعال تھائیرائیڈ فنکشن یا گردے کی بیماریوں کی وجہ سے ہوتا,single function word labelled as entity
+1285,99,99,Disease,کے,ڈاکٹر دماغی اسکین اور آنکھوں کے معائنے کے لیے کہہ سکتا,single function word labelled as entity
+1321,11,22,Symptom,دباؤ ۔ کمر ، پیٹ کے نچلے حصے اور ٹانگوں میں درد,مادہ ۔ شرونیی درد اور دباؤ ۔ کمر ، پیٹ کے نچلے حصے اور ٹانگوں میں درد ۔ پیشاب میں درد یا,span crosses sentence punctuation
+1342,16,16,Disease,اور,، وجوہات ، تشخیص ، اور علاج کیا ہے ؟ اوسٹیو,single function word labelled as entity
+1354,43,49,Sign,ہے ۔ جوڑوں یا کھیلوں کی چوٹیں,ہونے کا امکان بڑھ جاتا ہے ۔ جوڑوں یا کھیلوں کی چوٹیں ۔ : کوئیگھٹنوں کی چوٹ,span crosses sentence punctuation
+1371,54,55,Disease,میں پتھری,کرنا پڑتا ہے ۔ رگوںپتتاشی میں پتھری ، جوڑوں کا درد اور,span starts with function word
+1396,11,11,Symptom,ذیل,کی علامات اور علامات درج ذیل ہیں ۔ سر درد چکر,single function word labelled as entity
+1438,0,2,Anatomy,یہ اس وقت,یہ اس وقت ہوتا ہے جب دماغ میں,span starts with function word
+1497,99,101,Medication,میں امداد کے,۔ برونکائٹس کے شدید معاملات میں امداد کے لیے دوائیں تجویز کی جاتی,span starts with function word
+1498,21,25,Medication,نے سفارش کی ہے کہ,کیئر پروڈکٹس ریگولیٹری ایجنسی ) نے سفارش کی ہے کہ چھ سال سے کم عمر,span starts with function word
+1498,97,100,Symptom,اور آرام دہ اور,کو کم کر سکتا ہے اور آرام دہ اور پرسکون کرنے میں مدد کر,span starts with function word
+1508,203,205,Symptom,کو زیادہ کھینچا,ہوتا ہے جب ایک پٹھوں کو زیادہ کھینچا جاتا ہے یا پھٹا جاتا,span starts with function word
+1510,44,45,Disease,کی بیماری,پارکنسنز کی بیماری : پارکنسن کی بیماری ایک اعصابی عارضہ ہے جو,span starts with function word
+1514,106,107,Disease,کی سختی,علامات ہیں : اگر پٹھوں کی سختی لالی ، گرمی ، یا,span starts with function word
+1517,87,89,Lab_test,کا معائنہ کرنے,کے لیے پٹھوں اور جوڑوں کا معائنہ کرنے کے لیے استعمال کیا جا,span starts with function word
+1544,43,44,Disease,کا کینسر,سے ایک ہے ۔ ہڈی کا کینسر .,span starts with function word
+1620,25,26,Temporal,ایک سال,۔ سرکاری دستاویز کے مطابق ایک سال کے دوران ادویات کی قیمتوں,span starts with function word
+1621,14,15,Temporal,ایک سال,فیصد اضافہ دیکھا گیا ، ایک سال میں ڈاکٹرکلینک 12.80 فیصد تک,span starts with function word
+1621,60,61,Temporal,ایک سال,1.52 فیصد اضافہ ہوا ، ایک سال کے دوران میڈیکل ٹیسٹ 6.99,span starts with function word
+1621,84,85,Temporal,ایک سال,فیصد اضافہ دیکھا گیا ، ایک سال کے دوران اسپتالوں کی سہولیات,span starts with function word
+1679,6,7,Temporal,ایک دن,انسٹی ٹیوٹ آف کارڈیالوجی نے ایک دن میں دل سے متعلق 14,span starts with function word
+1707,78,79,Temporal,ایک ہفتے,ریڈنگ کا کہنا ہے کہ ایک ہفتے میں مریضوں کی تعداد میں,span starts with function word
+1748,34,35,Temporal,ایک روز,"ہے ۔ کورونا وائرس سے ایک روز میں کورونا سے1 , 094افراد",span starts with function word
+1850,74,75,Temporal,ایک دن,۔ رپورٹ کے مطابق صرف ایک دن میں 100 نئے کیسز اور,span starts with function word
