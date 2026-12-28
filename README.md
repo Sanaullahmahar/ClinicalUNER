@@ -2,7 +2,7 @@
 
 ClinicalUNER is a corpus of Urdu health text annotated with 14 clinical entity types in BIOES format. It comes with fixed training, validation and test splits and baseline code.
 
-**Paper:** S. Mahar, Alia, G. Arain, "ClinicalUNER: A Benchmark Dataset for Clinical Named Entity Recognition in Urdu", *International Journal of Innovations in Science & Technology (IJIST)*, 2026.
+**Paper:** S. Mahar, Alia, G. Arain, "ClinicalUNER: A Benchmark Dataset for Clinical Named Entity Recognition in Urdu"
 
 ## Files
 
